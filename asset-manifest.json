@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/textutils-React/static/css/main.7f62b1f1.css",
+    "main.js": "/textutils-React/static/js/main.0dc7c5bc.js",
+    "index.html": "/textutils-React/index.html",
+    "main.7f62b1f1.css.map": "/textutils-React/static/css/main.7f62b1f1.css.map",
+    "main.0dc7c5bc.js.map": "/textutils-React/static/js/main.0dc7c5bc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f62b1f1.css",
+    "static/js/main.0dc7c5bc.js"
+  ]
+}
